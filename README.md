@@ -1,6 +1,6 @@
 [README.md](https://github.com/user-attachments/files/37078048/README.md)# R4zun.github.io
 写真データからExif情報を取得し、ビューファインダー風のフレームをつける
-[# ViewFramer v1.0
+# ViewFramer v1.0
 
 開発者　Raz With Codex
 
@@ -34,4 +34,4 @@ index.html をブラウザーで開き、JPG または PNG を読み込みます
 ## v1.0
 AF 配置計算と選択状態のリセット処理を共通化しました。単一 HTML 形式を維持しています。
 JavaScript の構文、AF 配置 1,980 通りの従来結果との一致、フレーム配置 144 通り、連続面選択の模擬テストを確認しました。ブラウザーでの実画像操作は未確認です。
-Uploading README.md…]()
+Uploading README.md…
