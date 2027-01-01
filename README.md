@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/37078048/README.md)# R4zun.github.io
 写真データからExif情報を取得し、ビューファインダー風のフレームをつける
 # ViewFramer v1.0
 
